@@ -1,0 +1,488 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CV website – LW9 preview</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 10 10%27><text y=%278.5%27 font-size=%278%27>🎨</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root{color-scheme:light;--default-font:Arial,sans-serif;--heading-font:Arial,sans-serif;--default-color:#444;--heading-color:#272829;--accent-color:#149ddd;--background-color:#fff;--surface-color:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:var(--default-font);color:var(--default-color);background:var(--background-color)}
+h1,h2,h3,h4,h5,h6{color:var(--heading-color);font-family:var(--heading-font)}
+a{color:var(--accent-color);text-decoration:none}
+.header{position:fixed;top:0;left:0;bottom:0;width:260px;background:#040b14;padding:30px 16px;overflow:auto}
+.header h1{color:#fff;font-size:24px;text-align:center}
+.navmenu ul{list-style:none;padding:0;margin:30px 0}.navmenu a{display:block;color:#a8a9b4;padding:10px 15px;font-family:var(--nav-font,Arial)}
+.main{margin-left:260px}.section{padding:60px 0}.container{max-width:960px;margin:0 auto;padding:0 20px}
+.hero{background:#0b2a33;color:#fff;padding:120px 0}.hero h2{color:#fff;font-size:44px}.hero p{color:#fff}
+.section-title{text-align:center;padding-bottom:30px}
+.row{display:flex;flex-wrap:wrap;gap:20px}.col{flex:1 1 280px}
+.resume-item{position:relative;padding-bottom:20px;border-left:2px solid var(--accent-color);padding-left:20px;margin-bottom:10px}
+.skills .progress{height:60px;display:block;background:none}.skills .skill{display:block;padding:10px 0;font-weight:600;text-transform:uppercase}.skills .val{float:right;font-style:normal}
+.skills .progress-bar-wrap{background:#ddd;height:10px}.skills .progress-bar{height:10px;background:var(--accent-color)}
+.portfolio-filters{list-style:none;display:flex;justify-content:center;flex-wrap:wrap;padding:0}.portfolio-filters li{cursor:pointer;padding:6px 12px}
+.portfolio-item{flex:1 1 240px}.portfolio-content .ph{height:150px}.portfolio-info{padding:14px}
+.contact form{display:flex;flex-direction:column;gap:10px;max-width:420px;margin:auto}.contact input{padding:10px}
+button[type=submit]{background:var(--accent-color);color:#fff;border:0;padding:10px 30px}
+.footer{text-align:center;padding:30px}
+@media(max-width:991px){.header{position:static;width:auto}.main{margin-left:0}}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+</style>
+<style>
+
+
+
+:root {
+ 
+  --default-font: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+  --heading-font: "Space Grotesk", "Segoe UI", Arial, sans-serif;
+  --nav-font: "Space Grotesk", "Segoe UI", Arial, sans-serif;
+
+  
+  --default-color: #33424b;
+  --heading-color: #0f2a33;
+  --accent-color: #0b6e78;
+  --background-color: #f4f8f9;
+  --surface-color: #ffffff;
+
+
+  --lw-accent-dark: #084f57;
+  --lw-accent-soft: #e3f1f3;
+  --lw-border: #d5e2e6;
+  --lw-shadow: 0 6px 18px rgba(15, 42, 51, 0.08);
+  --lw-shadow-hover: 0 10px 26px rgba(15, 42, 51, 0.16);
+}
+
+body {
+  font-family: var(--default-font);
+  background-color: var(--background-color);
+}
+
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--heading-font);
+  color: var(--heading-color);
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+h1 { font-size: 3rem;    font-weight: 700; letter-spacing: -0.02em; }
+h2 { font-size: 2.1rem;  font-weight: 700; }
+h3 { font-size: 1.6rem;  font-weight: 600; }
+h4 { font-size: 1.3rem;  font-weight: 600; color: var(--accent-color); }
+h5 { font-size: 1.1rem;  font-weight: 600; }
+h6 { font-size: 0.95rem; font-weight: 500; letter-spacing: 0.02em; }
+
+.section-title h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--heading-color);
+}
+
+
+p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  letter-spacing: 0.01em;
+  margin-bottom: 1.1rem;
+}
+
+
+.main p a,
+.main li > a,
+.footer .credits a {
+  color: var(--accent-color);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  transition: color 0.2s ease, text-decoration-thickness 0.2s ease;
+}
+
+.main p a:hover,
+.main li > a:hover,
+.footer .credits a:hover {
+  color: var(--lw-accent-dark);
+  text-decoration-thickness: 3px;
+}
+
+.main p a:active,
+.main li > a:active,
+.footer .credits a:active {
+  color: #000;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #f2a900;
+  outline-offset: 3px;
+}
+
+
+.btn,
+.btn-primary,
+button[type="submit"],
+.contact .php-email-form button[type="submit"] {
+  font-family: var(--heading-font);
+  font-weight: 600;
+  color: #ffffff;
+  background-color: var(--accent-color);
+  border: 2px solid var(--accent-color);
+  border-radius: 999px;
+  padding: 12px 34px;
+  box-shadow: 0 4px 10px rgba(11, 110, 120, 0.25);
+  transition: background-color 0.2s ease, color 0.2s ease,
+              transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover,
+.btn-primary:hover,
+button[type="submit"]:hover,
+.contact .php-email-form button[type="submit"]:hover {
+  color: var(--accent-color);
+  background-color: #ffffff;
+  border-color: var(--accent-color);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(11, 110, 120, 0.3);
+}
+
+.btn:active,
+.btn-primary:active,
+button[type="submit"]:active,
+.contact .php-email-form button[type="submit"]:active {
+  color: #ffffff;
+  background-color: var(--lw-accent-dark);
+  border-color: var(--lw-accent-dark);
+  transform: translateY(1px) scale(0.98);
+  box-shadow: inset 0 3px 6px rgba(0, 0, 0, 0.3);
+}
+
+
+.about.section,
+.resume.section,
+.portfolio.section {
+  padding: 90px 0;
+}
+
+.about .section-title,
+.resume .section-title,
+.portfolio .section-title {
+  margin-bottom: 50px;
+}
+
+
+.about .content {
+  background-color: var(--surface-color);
+  border: 1px solid var(--lw-border);
+  border-radius: 16px;
+  box-shadow: var(--lw-shadow);
+  padding: 32px 36px;
+}
+
+.about .content ul {
+  padding: 0;
+  margin-top: 1.25rem;
+}
+
+.about .content ul li {
+  padding: 8px 0;
+  margin-bottom: 6px;
+  border-bottom: 1px dashed var(--lw-border);
+}
+
+.about img {
+  border-radius: 16px;
+  box-shadow: var(--lw-shadow);
+}
+
+
+.resume .resume-title {
+  margin-top: 10px;
+  margin-bottom: 22px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--lw-border);
+}
+
+.resume .resume-item {
+  background-color: var(--surface-color);
+  border: 1px solid var(--lw-border);
+  border-left: 5px solid var(--accent-color);
+  border-radius: 12px;
+  box-shadow: var(--lw-shadow);
+  padding: 22px 26px 12px 30px;
+  margin-bottom: 24px;
+}
+
+.resume .resume-item::before {
+  display: none; 
+}
+
+.resume .resume-item h4 {
+  margin-bottom: 8px;
+}
+
+.resume .resume-item ul {
+  padding-left: 20px;
+}
+
+
+.portfolio .portfolio-filters {
+  padding: 0;
+  margin: 0 auto 36px auto;
+}
+
+.portfolio .portfolio-filters li {
+  font-family: var(--heading-font);
+  font-weight: 500;
+  color: var(--heading-color);
+  background-color: var(--surface-color);
+  border: 1px solid var(--lw-border);
+  border-radius: 999px;
+  padding: 8px 20px;
+  margin: 0 6px 10px 6px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.portfolio .portfolio-filters li:hover,
+.portfolio .portfolio-filters li.filter-active {
+  color: #ffffff;
+  background-color: var(--accent-color);
+  border-color: var(--accent-color);
+}
+
+.portfolio .portfolio-item {
+  padding: 14px;
+}
+
+.portfolio .portfolio-content {
+  background-color: var(--surface-color);
+  border: 1px solid var(--lw-border);
+  border-radius: 16px;
+  box-shadow: var(--lw-shadow);
+  overflow: hidden;
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.portfolio .portfolio-content:hover {
+  box-shadow: var(--lw-shadow-hover);
+  transform: translateY(-4px);
+}
+
+
+.navmenu a,
+.navmenu a:focus {
+  color: #d5e2e6;
+  background-color: transparent;
+  border-left: 3px solid transparent;
+  border-radius: 12px;
+  padding: 11px 16px;
+  margin: 4px 0;
+  transition: background-color 0.25s ease, border-color 0.25s ease,
+              color 0.25s ease;
+}
+
+.navmenu a:hover,
+.navmenu li:hover > a {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-left-color: #7fd3db;
+}
+
+.navmenu a.active,
+.navmenu a.active:focus {
+  color: #ffffff;
+  background-color: var(--accent-color);
+  border-left-color: #7fd3db;
+}
+
+
+.skills .progress-bar-wrap,
+.skills .progress:not(:has(.progress-bar-wrap)) {
+  height: 14px;
+  background-color: #dbe7eb;
+  border-radius: 999px;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.18);
+  overflow: hidden;
+}
+
+.skills .progress-bar {
+  height: 14px;
+  background: linear-gradient(90deg, #0b6e78, #2aa3ad);
+  border-radius: 999px;
+}
+
+
+.lw8-ol {
+  list-style: none;
+  counter-reset: lw-step;
+  padding-left: 0;
+}
+
+.lw8-ol > li {
+  counter-increment: lw-step;
+  position: relative;
+  padding: 10px 14px 10px 54px;
+  margin-bottom: 10px;
+  background-color: var(--surface-color);
+  border: 1px solid var(--lw-border);
+  border-radius: 10px;
+}
+
+.lw8-ol > li::before {
+  content: counter(lw-step);
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  text-align: center;
+  font-family: var(--heading-font);
+  font-weight: 700;
+  color: #ffffff;
+  background-color: var(--accent-color);
+  border-radius: 50%;
+}
+
+
+.lw8-ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.lw8-ul > li {
+  position: relative;
+  padding: 8px 0 8px 34px;
+}
+
+.lw8-ul > li::before {
+  content: "\2713"; 
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 22px;
+  height: 22px;
+  line-height: 22px;
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--accent-color);
+  background-color: var(--lw-accent-soft);
+  border-radius: 6px;
+}
+
+
+.lw8-ol ul,
+.lw8-ol ol,
+.lw8-ul ul,
+.lw8-ul ol {
+  list-style: none;
+  counter-reset: lw-sub;
+  margin: 8px 0 4px 0;
+  padding-left: 12px;
+  border-left: 2px dashed #8fb7bd;
+}
+
+.lw8-ol ul > li,
+.lw8-ol ol > li,
+.lw8-ul ul > li,
+.lw8-ul ol > li {
+  counter-increment: lw-sub;
+  position: relative;
+  padding: 4px 0 4px 26px;
+  margin: 0;
+  font-size: 0.95rem;
+  color: #5a6a73;
+  background: none;
+  border: 0;
+}
+
+.lw8-ol ul > li::before,
+.lw8-ol ol > li::before,
+.lw8-ul ul > li::before,
+.lw8-ul ol > li::before {
+  content: "\2013"; 
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  transform: none;
+  width: auto;
+  height: auto;
+  line-height: inherit;
+  font-weight: 600;
+  color: #8a5a00;
+  background: none;
+  border-radius: 0;
+}
+
+
+.lw8-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--surface-color);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--lw-shadow);
+}
+
+.lw8-table th,
+.lw8-table td {
+  padding: 14px 18px;          
+  text-align: center;          
+  vertical-align: middle;
+  border-bottom: 1px solid var(--lw-border);
+}
+
+
+.lw8-table thead th,
+.lw8-table tr:first-child th {
+  font-family: var(--heading-font);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: #ffffff;
+  background-color: var(--heading-color);
+  border-bottom: 3px solid var(--accent-color);
+}
+
+.lw8-table tbody tr:nth-child(even) {
+  background-color: var(--lw-accent-soft);
+}
+
+
+.lw8-table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+.lw8-table tbody tr:hover {
+  background-color: #c7e3e7;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
+
+.ph{background:linear-gradient(135deg,#0b6e78,#7fd3db)}
+</style></head><body>
+<header class="header"><h1>Your Name</h1>
+<nav class="navmenu"><ul><li><a href="#home" class="active">Home</a></li><li><a href="#about">About</a></li><li><a href="#resume">Resume</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#lists">Lists &amp; Table</a></li><li><a href="#contact">Contact</a></li></ul></nav></header>
+<main class="main">
+<section id="home" class="hero section dark-background"><div class="container"><h2>Your Name</h2><p>Web developer &amp; student at Vilnius Tech. <a href="#contact" style="color:#fff">Contact me</a></p></div></section>
+<section id="about" class="about section"><div class="container"><div class="section-title"><h2>About</h2><p>Short intro about me</p></div>
+<div class="row"><div class="col content"><h3>Junior Web Developer</h3><p>I build simple websites with HTML, CSS and JavaScript. Read my <a href="#resume">resume</a> for details.</p><ul><li><strong>Birthday:</strong> 1 Jan 2005</li><li><strong>City:</strong> Vilnius</li><li><strong>Degree:</strong> Bachelor</li></ul></div></div></div></section>
+<section id="resume" class="resume section"><div class="container"><div class="section-title"><h2>Resume</h2></div>
+<div class="row"><div class="col"><h3 class="resume-title">Education</h3><div class="resume-item"><h4>Software Engineering</h4><h5>2023 – 2027</h5><p>Vilnius Tech, Lithuania</p></div><div class="resume-item"><h4>High School</h4><h5>2019 – 2023</h5><p>Vilnius Gymnasium</p></div></div>
+<div class="col"><h3 class="resume-title">Experience</h3><div class="resume-item"><h4>Intern Developer</h4><h5>2025</h5><ul><li>Built landing pages</li><li>Fixed UI bugs</li></ul></div></div></div>
+<div class="skills" style="margin-top:30px"><div class="progress"><span class="skill">HTML <i class="val">90%</i></span><div class="progress-bar-wrap"><div class="progress-bar" style="width:90%"></div></div></div><div class="progress"><span class="skill">CSS <i class="val">75%</i></span><div class="progress-bar-wrap"><div class="progress-bar" style="width:75%"></div></div></div><div class="progress"><span class="skill">JavaScript <i class="val">55%</i></span><div class="progress-bar-wrap"><div class="progress-bar" style="width:55%"></div></div></div></div></div></section>
+<section id="portfolio" class="portfolio section"><div class="container"><div class="section-title"><h2>Portfolio</h2></div>
+<ul class="portfolio-filters"><li class="filter-active">All</li><li>Web</li><li>Apps</li></ul>
+<div class="row"><div class="portfolio-item"><div class="portfolio-content"><div class="ph"></div><div class="portfolio-info"><h4>CV website</h4><p>HTML + CSS</p></div></div></div><div class="portfolio-item"><div class="portfolio-content"><div class="ph"></div><div class="portfolio-info"><h4>Todo app</h4><p>JavaScript</p></div></div></div><div class="portfolio-item"><div class="portfolio-content"><div class="ph"></div><div class="portfolio-info"><h4>Landing page</h4><p>Bootstrap</p></div></div></div></div></div></section>
+<section id="lists" class="section"><div class="container"><div class="section-title"><h2>Lists &amp; Table (LW8)</h2></div>
+<div class="row"><div class="col"><ol class="lw8-ol"><li>Learn HTML<ul><li>Tags</li><li>Forms</li></ul></li><li>Learn CSS</li><li>Learn JS</li></ol></div>
+<div class="col"><ul class="lw8-ul"><li>Responsive layout<ol><li>Flexbox</li><li>Grid</li></ol></li><li>Accessible colours</li><li>GitHub Pages</li></ul></div></div>
+<table class="lw8-table" style="margin-top:20px"><thead><tr><th>Course</th><th>Year</th><th>Grade</th></tr></thead><tbody><tr><td>Script Programming</td><td>2026</td><td>10</td></tr><tr><td>Databases</td><td>2025</td><td>9</td></tr><tr><td>Algorithms</td><td>2025</td><td>8</td></tr><tr><td>Networks</td><td>2024</td><td>9</td></tr></tbody></table></div></section>
+<section id="contact" class="contact section"><div class="container"><div class="section-title"><h2>Contact</h2></div><form onsubmit="return false"><input placeholder="Your email"><input placeholder="Subject"><button type="submit">Send message</button></form></div></section>
+<footer class="footer"><div class="credits">Designed by <a href="#home">Your Name</a></div></footer>
+</main></body></html>
