@@ -1,244 +1,511 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <meta name="author" content="Sabir Hasanov">
-    <meta name="description" content="Sabir Hasanov CV page">
-    <title>My CV</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 10 10%27><text y=%278.5%27 font-size=%278%27>🎨</text></svg>">
-    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <meta name="description" content="Personal CV and portfolio of Sabir Hasanov">
+
+    <title>Sabir Hasanov | Personal Portfolio</title>
+
     <link rel="stylesheet" href="assets/css/main.css">
     <link rel="stylesheet" href="assets/css/custom.css">
 </head>
+
 <body>
 
-<header class="header">
-    <h1>Sabir Hasanov</h1>
-    <nav class="navmenu">
-        <ul>
-            <li><a href="#home" class="active">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#resume">Resume</a></li>
-            <li><a href="#portfolio">Portfolio</a></li>
-            <li><a href="#skill-progress">Skill Progress</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#lists">Lists &amp; Table</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-</header>
+    <!-- NAVIGATION -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">SH<span>.</span></a>
 
-<main class="main">
-    <section id="home" class="hero section">
-        <div class="container">
-            <h2>Sabir Hasanov</h2>
-            <p>AI Systems student at Vilnius Tech. <a href="#contact" class="hero-link">Contact me</a></p>
-        </div>
-    </section>
-
-    <section id="about" class="about section">
-        <div class="container">
-            <div class="section-title">
-                <h2>About</h2>
-                <p>A little about my education and interests</p>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#resume">Resume</a>
+                <a href="#skills">Skills</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
             </div>
-            <div class="row">
-                <div class="col content about-content">
-                    <h3>AI Systems Student</h3>
-                    <p>Bachelor’s student at Vilnius Tech interested in artificial intelligence, data analytics and software development. Read my <a href="#resume">resume</a> for details.</p>
-                    <ul>
-                        <li><strong>Birthday:</strong> 9 August 2007</li>
-                        <li><strong>City:</strong> Vilnius</li>
-                        <li><strong>Degree:</strong> Bachelor</li>
-                    </ul>
-                    <div class="about-shapes" aria-hidden="true">
-                        <span class="shape-circle"></span>
-                        <span class="shape-triangle"></span>
+
+            <a href="#contact" class="nav-button">Let's Talk</a>
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <main>
+
+        <section class="hero" id="home">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+
+                    <h1>
+                        Hi, I'm <span>Sabir Hasanov</span>
+                    </h1>
+
+                    <h2>Student & Future AI Specialist</h2>
+
+                    <p class="hero-description">
+                        I am a university student interested in technology,
+                        programming, artificial intelligence and continuous
+                        personal development.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#resume" class="button primary-button">
+                            View My CV
+                        </a>
+
+                        <a href="#contact" class="button secondary-button">
+                            Contact Me
+                        </a>
+                    </div>
+
+                    <div class="hero-location">
+                        <span>📍</span> Vilnius, Lithuania
                     </div>
                 </div>
-            </div>
-        </div>
-    </section>
 
-    <section id="resume" class="resume section">
-        <div class="container">
-            <div class="section-title"><h2>Resume</h2></div>
-            <div class="row">
-                <div class="col">
-                    <h3 class="resume-title">Education</h3>
-                    <div class="resume-item">
-                        <h4>Bachelor’s Degree – AI Systems</h4>
-                        <h5>2025 – Present</h5>
-                        <p>Vilnius Tech, Lithuania</p>
-                    </div>
-                    <div class="resume-item"><h4>High School</h4></div>
-                </div>
-                <div class="col">
-                    <h3 class="resume-title">Experience</h3>
-                    <div class="resume-item">
-                        <h4>Event Supervisor</h4>
-                        <h5>Sagar Hospitality</h5>
+                <div class="hero-card">
+                    <div class="profile-circle">SH</div>
+                    <p class="profile-name">Sabir Hasanov</p>
+                    <p class="profile-role">AI Systems Student</p>
+
+                    <div class="profile-divider"></div>
+
+                    <div class="profile-info">
+                        <p><span>Education</span> Vilnius Tech</p>
+                        <p><span>Location</span> Vilnius</p>
+                        <p><span>Focus</span> Technology & AI</p>
                     </div>
                 </div>
-            </div>
 
-            <div class="technical-skills">
-                <h3>Technical Skills</h3>
-                <div class="skill-line"><span>HTML</span><strong>90%</strong><div class="old-progress"><span style="width:90%"></span></div></div>
-                <div class="skill-line"><span>CSS</span><strong>75%</strong><div class="old-progress"><span style="width:75%"></span></div></div>
-                <div class="skill-line"><span>JavaScript</span><strong>55%</strong><div class="old-progress"><span style="width:55%"></span></div></div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="portfolio" class="portfolio section">
+
+        <!-- ABOUT SECTION -->
+        <section class="section about-section" id="about">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">GET TO KNOW ME</p>
+                    <h2>About <span>Me</span></h2>
+                </div>
+
+                <div class="about-content">
+
+                    <div class="about-decoration">
+                        <div class="about-shape shape-one"></div>
+                        <div class="about-shape shape-two"></div>
+                        <div class="about-initials">SH</div>
+                    </div>
+
+                    <div class="about-text">
+                        <h3>A little bit about myself</h3>
+
+                        <p>
+                            My name is Sabir Hasanov. I am a student at
+                            Vilnius Tech, currently studying AI Systems.
+                            I am interested in programming, artificial
+                            intelligence and modern technologies.
+                        </p>
+
+                        <p>
+                            I enjoy learning new skills, solving problems
+                            and improving my technical knowledge. My goal
+                            is to gain practical experience and develop
+                            into a professional in the technology field.
+                        </p>
+
+                        <div class="about-details">
+                            <div>
+                                <span>Name:</span>
+                                <strong>Sabir Hasanov</strong>
+                            </div>
+
+                            <div>
+                                <span>Birthday:</span>
+                                <strong>9 August 2007</strong>
+                            </div>
+
+                            <div>
+                                <span>City:</span>
+                                <strong>Vilnius, Lithuania</strong>
+                            </div>
+
+                            <div>
+                                <span>Degree:</span>
+                                <strong>Bachelor</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- RESUME SECTION -->
+        <section class="section resume-section" id="resume">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">MY BACKGROUND</p>
+                    <h2>Education & <span>Experience</span></h2>
+                </div>
+
+                <div class="resume-grid">
+
+                    <div class="resume-card">
+                        <div class="resume-icon">🎓</div>
+                        <p class="resume-date">2025 – Present</p>
+                        <h3>Bachelor's Degree</h3>
+                        <h4>Vilnius Tech</h4>
+                        <p>
+                            Currently studying AI Systems and developing
+                            knowledge in programming, mathematics and
+                            information technologies.
+                        </p>
+                    </div>
+
+                    <div class="resume-card">
+                        <div class="resume-icon">💼</div>
+                        <p class="resume-date">Work Experience</p>
+                        <h3>Event Supervisor</h3>
+                        <h4>Sagar Hospitality</h4>
+                        <p>
+                            Experience in event supervision, organisation,
+                            communication and working with people.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SKILL KANBAN SECTION -->
+        <section class="section skills-section" id="skills">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">LAB WORK 10</p>
+                    <h2>My Skill <span>Progress</span></h2>
+
+                    <p class="section-description">
+                        A visual overview of my current competencies,
+                        learning progress and future goals.
+                    </p>
+                </div>
+
+
+                <!-- XP DASHBOARD -->
+                <div class="xp-dashboard">
+
+                    <div class="xp-main">
+                        <p class="dashboard-label">TOTAL EXPERIENCE</p>
+                        <h3>350 <span>XP</span></h3>
+                        <p class="rank-label">Level 4 — Professional</p>
+
+                        <div class="xp-progress">
+                            <div class="xp-progress-fill"></div>
+                        </div>
+
+                        <p class="xp-note">
+                            Professional level reached — 300 XP required.
+                        </p>
+                    </div>
+
+                    <div class="xp-stat">
+                        <span class="stat-icon">📚</span>
+                        <h3>8</h3>
+                        <p>Total Skills</p>
+                    </div>
+
+                    <div class="xp-stat">
+                        <span class="stat-icon">✓</span>
+                        <h3>3</h3>
+                        <p>Completed Skills</p>
+                    </div>
+
+                    <div class="xp-stat">
+                        <span class="stat-icon">37.5%</span>
+                        <h3>37.5%</h3>
+                        <p>Completion Rate</p>
+                    </div>
+
+                </div>
+
+
+                <!-- LEVEL TABLE -->
+                <div class="level-table-wrapper">
+                    <h3>XP Level System</h3>
+
+                    <table class="level-table">
+                        <thead>
+                            <tr>
+                                <th>Level</th>
+                                <th>XP Required</th>
+                                <th>Rank</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Level 1</td>
+                                <td>0–49 XP</td>
+                                <td>Beginner</td>
+                            </tr>
+
+                            <tr>
+                                <td>Level 2</td>
+                                <td>50–149 XP</td>
+                                <td>Trainee</td>
+                            </tr>
+
+                            <tr>
+                                <td>Level 3</td>
+                                <td>150–299 XP</td>
+                                <td>Specialist</td>
+                            </tr>
+
+                            <tr class="current-level">
+                                <td>Level 4</td>
+                                <td>300+ XP</td>
+                                <td>Professional</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+
+                <!-- KANBAN BOARD -->
+                <div class="kanban-board">
+
+                    <!-- COMPLETED -->
+                    <div class="kanban-column">
+                        <div class="column-heading completed-heading">
+                            <h3>Completed</h3>
+                            <span>3 Skills</span>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-card-top">
+                                <h4>Python Basics</h4>
+                                <span class="xp-badge">80 XP</span>
+                            </div>
+                            <p>Programming fundamentals and basic syntax.</p>
+                            <span class="skill-status completed-status">
+                                Completed
+                            </span>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-card-top">
+                                <h4>HTML</h4>
+                                <span class="xp-badge">40 XP</span>
+                            </div>
+                            <p>Creating and structuring web pages.</p>
+                            <span class="skill-status completed-status">
+                                Completed
+                            </span>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-card-top">
+                                <h4>Git & GitHub</h4>
+                                <span class="xp-badge">20 XP</span>
+                            </div>
+                            <p>Basic version control and repositories.</p>
+                            <span class="skill-status completed-status">
+                                Completed
+                            </span>
+                        </div>
+                    </div>
+
+
+                    <!-- IN PROGRESS -->
+                    <div class="kanban-column">
+                        <div class="column-heading progress-heading">
+                            <h3>In Progress</h3>
+                            <span>2 Skills</span>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-card-top">
+                                <h4>CSS</h4>
+                                <span class="xp-badge">60 XP</span>
+                            </div>
+                            <p>Styling, layouts and responsive design.</p>
+                            <span class="skill-status progress-status">
+                                In Progress
+                            </span>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-card-top">
+                                <h4>C++</h4>
+                                <span class="xp-badge">40 XP</span>
+                            </div>
+                            <p>Object-oriented programming and data structures.</p>
+                            <span class="skill-status progress-status">
+                                In Progress
+                            </span>
+                        </div>
+                    </div>
+
+
+                    <!-- PLANNED -->
+                    <div class="kanban-column">
+                        <div class="column-heading planned-heading">
+                            <h3>Planned</h3>
+                            <span>3 Skills</span>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-card-top">
+                                <h4>SQL</h4>
+                                <span class="xp-badge">40 XP</span>
+                            </div>
+                            <p>Database design and SQL queries.</p>
+                            <span class="skill-status planned-status">
+                                Planned
+                            </span>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-card-top">
+                                <h4>MATLAB</h4>
+                                <span class="xp-badge">30 XP</span>
+                            </div>
+                            <p>Mathematical calculations and simulations.</p>
+                            <span class="skill-status planned-status">
+                                Planned
+                            </span>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-card-top">
+                                <h4>Machine Learning</h4>
+                                <span class="xp-badge">40 XP</span>
+                            </div>
+                            <p>Introduction to machine learning concepts.</p>
+                            <span class="skill-status planned-status">
+                                Planned
+                            </span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- SERVICES SECTION -->
+        <section class="section services-section" id="services">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">WHAT I AM INTERESTED IN</p>
+                    <h2>My Areas of <span>Interest</span></h2>
+                </div>
+
+                <div class="services-grid">
+
+                    <div class="service-card">
+                        <div class="service-icon">💻</div>
+                        <h3>Programming</h3>
+                        <p>
+                            Learning programming languages and developing
+                            practical software skills.
+                        </p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">🤖</div>
+                        <h3>Artificial Intelligence</h3>
+                        <p>
+                            Exploring AI technologies, machine learning
+                            and intelligent systems.
+                        </p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">🌐</div>
+                        <h3>Web Development</h3>
+                        <p>
+                            Building websites and learning modern
+                            web technologies.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section class="section contact-section" id="contact">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">GET IN TOUCH</p>
+                    <h2>Contact <span>Me</span></h2>
+                    <p class="section-description">
+                        Feel free to contact me for professional
+                        opportunities or collaboration.
+                    </p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-item">
+                        <span>📍</span>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Vilnius, Lithuania</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <span>🎓</span>
+                        <div>
+                            <h3>University</h3>
+                            <p>Vilnius Tech</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <span>💼</span>
+                        <div>
+                            <h3>Professional Interests</h3>
+                            <p>Technology, AI and Programming</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
         <div class="container">
-            <div class="section-title"><h2>Portfolio</h2></div>
-            <ul class="portfolio-filters">
-                <li class="filter-active">All</li><li>Web</li><li>Apps</li>
-            </ul>
-            <div class="row">
-                <div class="portfolio-item"><div class="portfolio-content"><div class="ph"></div><div class="portfolio-info"><h4>CV Website</h4><p>HTML + CSS</p></div></div></div>
-                <div class="portfolio-item"><div class="portfolio-content"><div class="ph"></div><div class="portfolio-info"><h4>To-do App</h4><p>JavaScript</p></div></div></div>
-                <div class="portfolio-item"><div class="portfolio-content"><div class="ph"></div><div class="portfolio-info"><h4>Landing Page</h4><p>Responsive web design</p></div></div></div>
-            </div>
+            <a href="#home" class="logo">SH<span>.</span></a>
+
+            <p>© 2026 Sabir Hasanov. All Rights Reserved.</p>
+
+            <a href="#home" class="back-to-top">Back to top ↑</a>
         </div>
-    </section>
+    </footer>
 
-    <!-- LW10 mandatory task: Skill Progress Module -->
-    <section id="skill-progress" class="skill-progress section">
-        <div class="container">
-            <div class="section-title">
-                <h2>User Competency Progress Module</h2>
-                <p>Track my web development and AI systems skills, experience points and progress.</p>
-            </div>
-
-            <div class="progress-summary">
-                <div class="summary-intro">
-                    <span class="summary-icon">⌘</span>
-                    <div><strong>AI Systems &amp; Web Development</strong><small>Student progress</small></div>
-                </div>
-                <div class="summary-stat"><small>Total XP</small><strong>300 XP</strong></div>
-                <div class="summary-stat"><small>Level</small><strong>Level 4</strong></div>
-                <div class="summary-stat"><small>Rank</small><strong>Professional</strong></div>
-            </div>
-
-            <div class="xp-progress-card">
-                <div class="xp-progress-heading"><strong>Progress to Professional rank</strong><span>300 / 300 XP · 100%</span></div>
-                <div class="xp-track"><div class="xp-fill"></div></div>
-                <p>300 XP is the threshold for Level 4 – Professional.</p>
-            </div>
-
-            <div class="skill-statistics">
-                <h3>Skill Statistics</h3>
-                <div class="statistics-grid">
-                    <div><span class="stat-icon">▦</span><small>Total Skills</small><strong>6</strong></div>
-                    <div><span class="stat-icon completed-icon">✓</span><small>Completed Skills</small><strong>2</strong></div>
-                    <div><span class="stat-icon">◔</span><small>Completion Rate</small><strong>33%</strong></div>
-                </div>
-            </div>
-
-            <div class="kanban-heading">
-                <h3>Skill Kanban Board</h3>
-                <p>Skills are organised by their current progress status.</p>
-            </div>
-
-            <div class="kanban-board">
-                <div class="kanban-column planned">
-                    <div class="column-heading"><span>▢</span><h4>Planned</h4><small>2 skills</small></div>
-                    <article class="skill-card">
-                        <div class="skill-card-top"><h5>Python for Machine Learning</h5><strong>50 XP</strong></div>
-                        <span class="status planned-status">Planned</span>
-                    </article>
-                    <article class="skill-card">
-                        <div class="skill-card-top"><h5>Machine Learning Fundamentals</h5><strong>60 XP</strong></div>
-                        <span class="status planned-status">Planned</span>
-                    </article>
-                </div>
-
-                <div class="kanban-column in-progress">
-                    <div class="column-heading"><span>↻</span><h4>In Progress</h4><small>2 skills</small></div>
-                    <article class="skill-card">
-                        <div class="skill-card-top"><h5>Data Analytics</h5><strong>45 XP</strong></div>
-                        <span class="status progress-status">In Progress</span>
-                    </article>
-                    <article class="skill-card">
-                        <div class="skill-card-top"><h5>JavaScript Basics</h5><strong>50 XP</strong></div>
-                        <span class="status progress-status">In Progress</span>
-                    </article>
-                </div>
-
-                <div class="kanban-column completed">
-                    <div class="column-heading"><span>✓</span><h4>Completed</h4><small>2 skills</small></div>
-                    <article class="skill-card">
-                        <div class="skill-card-top"><h5>HTML Structure</h5><strong>40 XP</strong></div>
-                        <span class="status completed-status">Completed</span>
-                    </article>
-                    <article class="skill-card">
-                        <div class="skill-card-top"><h5>CSS Layout</h5><strong>55 XP</strong></div>
-                        <span class="status completed-status">Completed</span>
-                    </article>
-                </div>
-            </div>
-
-            <p class="module-note">Example progress values for Laboratory Work 10. JavaScript functionality will be added in Laboratory Work 12.</p>
-        </div>
-    </section>
-
-    <!-- LW10 complementary task: animated Services background -->
-    <section id="services" class="services section">
-        <div class="container">
-            <div class="section-title"><h2>Services</h2><p>Example services related to my web and technology interests</p></div>
-            <div class="services-grid">
-                <article class="service-card"><span>01</span><h3>Website Development</h3><p>Creating simple and responsive personal websites using HTML and CSS.</p></article>
-                <article class="service-card"><span>02</span><h3>Basic Data Analysis</h3><p>Organising and analysing data with beginner-friendly programming tools.</p></article>
-                <article class="service-card"><span>03</span><h3>Website Styling</h3><p>Improving page layouts, colours, typography and visual consistency.</p></article>
-            </div>
-        </div>
-    </section>
-
-    <section id="lists" class="lists section">
-        <div class="container">
-            <div class="section-title"><h2>Lists &amp; Table (LW8)</h2></div>
-            <div class="row">
-                <div class="col">
-                    <ol class="lw8-ol">
-                        <li>Learn HTML<ul><li>Tags</li><li>Forms</li></ul></li>
-                        <li>Learn CSS</li><li>Learn JavaScript</li>
-                    </ol>
-                </div>
-                <div class="col">
-                    <ul class="lw8-ul">
-                        <li>Responsive layout<ol><li>Flexbox</li><li>Grid</li></ol></li>
-                        <li>Accessible colours</li><li>GitHub Pages</li>
-                    </ul>
-                </div>
-            </div>
-            <table class="lw8-table">
-                <thead><tr><th>Course</th><th>Year</th><th>Grade</th></tr></thead>
-                <tbody>
-                    <tr><td>Script Programming</td><td>2026</td><td>10</td></tr>
-                    <tr><td>Databases</td><td>2025</td><td>9</td></tr>
-                    <tr><td>Algorithms</td><td>2025</td><td>8</td></tr>
-                    <tr><td>Networks</td><td>2024</td><td>9</td></tr>
-                </tbody>
-            </table>
-        </div>
-    </section>
-
-    <section id="contact" class="contact section">
-        <div class="container">
-            <div class="section-title"><h2>Contact</h2></div>
-            <form onsubmit="return false">
-                <input type="email" placeholder="Your email">
-                <input type="text" placeholder="Subject">
-                <button type="submit">Send message</button>
-            </form>
-        </div>
-    </section>
-
-    <footer class="footer"><div class="credits">Designed by <a href="#home">Sabir Hasanov</a></div></footer>
-</main>
 </body>
 </html>
