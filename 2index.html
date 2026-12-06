@@ -4,293 +4,330 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <meta name="author" content="Sabir Hasanov">
     <meta name="description" content="Sabir Hasanov CV page">
+
     <title>My CV</title>
 
-    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="assets/css/custom.css">
+    <link rel="stylesheet" href="assets/css/custom.css?v=3">
 </head>
 
 <body>
 
-<header class="header">
-    <h1>Sabir Hasanov</h1>
+    <!-- Navigation -->
+    <header class="site-header">
+        <a href="#home" class="logo">SH<span>.</span></a>
 
-    <nav class="navmenu">
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#resume">Resume</a></li>
-            <li><a href="#portfolio">Portfolio</a></li>
-            <li><a href="#skill-progress">Skill Progress</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#lists">Lists &amp; Table</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-</header>
+        <nav class="navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#resume">Resume</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#skill-progress">Skill Progress</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
 
-<main class="main">
+    <main>
 
-    <!-- HOME -->
-    <section id="home" class="hero section">
-        <div class="container">
-            <h2>Sabir Hasanov</h2>
-            <p>AI Systems student at Vilnius Tech.
-                <a href="#contact" class="hero-link">Contact me</a>
-            </p>
-        </div>
-    </section>
+        <!-- Home -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">WELCOME TO MY PERSONAL WEBSITE</p>
 
-    <!-- ABOUT -->
-    <section id="about" class="about section">
-        <div class="container">
-            <div class="section-title">
-                <h2>About</h2>
-                <p>A little about my education and interests</p>
+                <h1>Sabir Hasanov</h1>
+
+                <h2>AI Systems Student</h2>
+
+                <p class="hero-description">
+                    I am a Bachelor’s student at Vilnius Tech,
+                    interested in Artificial Intelligence,
+                    Data Analytics and Software Development.
+                </p>
+
+                <a href="#about" class="primary-button">Discover More</a>
             </div>
 
-            <div class="row">
-                <div class="col content about-content">
+            <div class="hero-decoration">
+                <div class="hero-circle">
+                    <span>AI</span>
+                </div>
+                <div class="hero-small-circle"></div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section about-section">
+            <div class="section-heading">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2>About Me</h2>
+                <p>A short introduction and some personal information.</p>
+            </div>
+
+            <div class="about-layout">
+                <div class="about-card">
                     <h3>AI Systems Student</h3>
 
                     <p>
-                        Bachelor’s student at Vilnius Tech interested in
-                        artificial intelligence, data analytics and
-                        software development.
+                        I study AI Systems at Vilnius Tech.
+                        I am interested in technology, programming,
+                        artificial intelligence and data analytics.
+                        My goal is to develop my technical knowledge
+                        and gain practical experience.
                     </p>
 
-                    <ul>
-                        <li><strong>Birthday:</strong> 9 August 2007</li>
-                        <li><strong>City:</strong> Vilnius</li>
-                        <li><strong>Degree:</strong> Bachelor</li>
-                    </ul>
+                    <a href="#resume" class="text-link">View my resume →</a>
+                </div>
 
-                    <!-- Animated CSS shapes -->
-                    <div class="about-shapes" aria-hidden="true">
-                        <span class="shape-circle"></span>
-                        <span class="shape-triangle"></span>
+                <div class="personal-info">
+                    <div class="info-item">
+                        <span>Birthday</span>
+                        <strong>9 August 2007</strong>
+                    </div>
+
+                    <div class="info-item">
+                        <span>City</span>
+                        <strong>Vilnius, Lithuania</strong>
+                    </div>
+
+                    <div class="info-item">
+                        <span>Degree</span>
+                        <strong>Bachelor</strong>
+                    </div>
+
+                    <div class="info-item">
+                        <span>University</span>
+                        <strong>Vilnius Tech</strong>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
 
-    <!-- RESUME -->
-    <section id="resume" class="resume section">
-        <div class="container">
+            <!-- Two animated CSS shapes -->
+            <div class="about-shapes" aria-hidden="true">
+                <span class="shape-circle"></span>
+                <span class="shape-triangle"></span>
+            </div>
+        </section>
 
-            <div class="section-title">
+        <!-- Resume -->
+        <section id="resume" class="section resume-section">
+            <div class="section-heading">
+                <p class="eyebrow">MY BACKGROUND</p>
                 <h2>Resume</h2>
+                <p>My education and professional experience.</p>
             </div>
 
-            <div class="row">
-                <div class="col">
-                    <h3 class="resume-title">Education</h3>
+            <div class="resume-grid">
 
-                    <div class="resume-item">
-                        <h4>Bachelor’s Degree – AI Systems</h4>
-                        <h5>2025 – Present</h5>
+                <div class="resume-card">
+                    <h3>Education</h3>
+
+                    <div class="timeline-item">
+                        <span class="timeline-dot"></span>
+                        <h4>Bachelor's Degree – AI Systems</h4>
+                        <p class="timeline-date">2025 – Present</p>
                         <p>Vilnius Tech, Lithuania</p>
                     </div>
 
-                    <div class="resume-item">
+                    <div class="timeline-item">
+                        <span class="timeline-dot"></span>
                         <h4>High School</h4>
+                        <p>Secondary education</p>
                     </div>
                 </div>
 
-                <div class="col">
-                    <h3 class="resume-title">Experience</h3>
+                <div class="resume-card">
+                    <h3>Experience</h3>
 
-                    <div class="resume-item">
+                    <div class="timeline-item">
+                        <span class="timeline-dot"></span>
                         <h4>Event Supervisor</h4>
-                        <h5>Sagar Hospitality</h5>
+                        <p class="timeline-date">Sagar Hospitality</p>
+                        <p>
+                            Supervising event activities,
+                            coordinating tasks and supporting
+                            daily operations.
+                        </p>
                     </div>
                 </div>
+
             </div>
 
             <div class="technical-skills">
                 <h3>Technical Skills</h3>
 
-                <div class="skill-line">
-                    <span>HTML</span>
-                    <strong>90%</strong>
-                    <div class="old-progress">
-                        <span style="width:90%"></span>
+                <div class="technical-skill">
+                    <div class="skill-label">
+                        <span>HTML</span>
+                        <strong>90%</strong>
+                    </div>
+                    <div class="technical-track">
+                        <div style="width: 90%"></div>
                     </div>
                 </div>
 
-                <div class="skill-line">
-                    <span>CSS</span>
-                    <strong>75%</strong>
-                    <div class="old-progress">
-                        <span style="width:75%"></span>
+                <div class="technical-skill">
+                    <div class="skill-label">
+                        <span>CSS</span>
+                        <strong>75%</strong>
+                    </div>
+                    <div class="technical-track">
+                        <div style="width: 75%"></div>
                     </div>
                 </div>
 
-                <div class="skill-line">
-                    <span>JavaScript</span>
-                    <strong>55%</strong>
-                    <div class="old-progress">
-                        <span style="width:55%"></span>
+                <div class="technical-skill">
+                    <div class="skill-label">
+                        <span>JavaScript</span>
+                        <strong>55%</strong>
+                    </div>
+                    <div class="technical-track">
+                        <div style="width: 55%"></div>
                     </div>
                 </div>
             </div>
+        </section>
 
-        </div>
-    </section>
-
-    <!-- PORTFOLIO -->
-    <section id="portfolio" class="portfolio section">
-        <div class="container">
-
-            <div class="section-title">
+        <!-- Portfolio -->
+        <section id="portfolio" class="section portfolio-section">
+            <div class="section-heading">
+                <p class="eyebrow">MY WORK</p>
                 <h2>Portfolio</h2>
+                <p>Some examples of my programming and web development projects.</p>
             </div>
 
-            <ul class="portfolio-filters">
-                <li class="filter-active">All</li>
-                <li>Web</li>
-                <li>Apps</li>
-            </ul>
+            <div class="portfolio-grid">
 
-            <div class="row">
+                <article class="portfolio-card">
+                    <div class="portfolio-number">01</div>
+                    <div class="portfolio-icon">&lt;/&gt;</div>
+                    <h3>CV Website</h3>
+                    <p>A personal website created using HTML and CSS.</p>
+                    <span class="project-tag">HTML · CSS</span>
+                </article>
 
-                <div class="portfolio-item">
-                    <div class="portfolio-content">
-                        <div class="ph"></div>
-                        <div class="portfolio-info">
-                            <h4>CV Website</h4>
-                            <p>HTML + CSS</p>
-                        </div>
-                    </div>
-                </div>
+                <article class="portfolio-card">
+                    <div class="portfolio-number">02</div>
+                    <div class="portfolio-icon">{ }</div>
+                    <h3>Programming</h3>
+                    <p>Programming exercises and basic algorithm development.</p>
+                    <span class="project-tag">Python · C++</span>
+                </article>
 
-                <div class="portfolio-item">
-                    <div class="portfolio-content">
-                        <div class="ph"></div>
-                        <div class="portfolio-info">
-                            <h4>To-do App</h4>
-                            <p>JavaScript</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-item">
-                    <div class="portfolio-content">
-                        <div class="ph"></div>
-                        <div class="portfolio-info">
-                            <h4>Landing Page</h4>
-                            <p>Responsive web design</p>
-                        </div>
-                    </div>
-                </div>
+                <article class="portfolio-card">
+                    <div class="portfolio-number">03</div>
+                    <div class="portfolio-icon">▥</div>
+                    <h3>Data Analysis</h3>
+                    <p>Working with data and technical calculations.</p>
+                    <span class="project-tag">MATLAB · Analytics</span>
+                </article>
 
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- LW10: SKILL PROGRESS MODULE -->
-    <section id="skill-progress" class="skill-progress section">
-        <div class="container">
-
-            <div class="section-title">
-                <h2>User Competency Progress Module</h2>
+        <!-- LW10 Skill Progress Module -->
+        <section id="skill-progress" class="section progress-section">
+            <div class="section-heading">
+                <p class="eyebrow">MY DEVELOPMENT</p>
+                <h2>User Competency Progress</h2>
                 <p>
-                    Track my web development and AI systems skills,
-                    experience points and progress.
+                    A visual overview of my current skills,
+                    experience points and learning progress.
                 </p>
             </div>
 
-            <!-- User progress summary -->
+            <!-- XP, Level and Rank -->
             <div class="progress-summary">
 
                 <div class="summary-intro">
-                    <span class="summary-icon">⌘</span>
+                    <div class="summary-symbol">★</div>
                     <div>
-                        <strong>AI Systems &amp; Web Development</strong>
-                        <small>Student progress</small>
+                        <strong>My Progress</strong>
+                        <span>AI Systems & Web Development</span>
                     </div>
                 </div>
 
                 <div class="summary-stat">
-                    <small>Total XP</small>
+                    <span>Total XP</span>
                     <strong>300 XP</strong>
                 </div>
 
                 <div class="summary-stat">
-                    <small>Level</small>
+                    <span>Current Level</span>
                     <strong>Level 4</strong>
                 </div>
 
                 <div class="summary-stat">
-                    <small>Rank</small>
+                    <span>Current Rank</span>
                     <strong>Professional</strong>
                 </div>
 
             </div>
 
-            <!-- XP progress bar -->
-            <div class="xp-progress-card">
+            <!-- XP Progress Bar -->
+            <div class="xp-card">
+                <div class="xp-heading">
+                    <div>
+                        <h3>Experience Progress</h3>
+                        <p>Progress towards Level 4</p>
+                    </div>
 
-                <div class="xp-progress-heading">
-                    <strong>Progress to Professional rank</strong>
-                    <span>300 / 300 XP · 100%</span>
+                    <strong>300 / 300 XP</strong>
                 </div>
 
                 <div class="xp-track">
                     <div class="xp-fill"></div>
                 </div>
 
-                <p>300 XP is the threshold for Level 4 – Professional.</p>
-
+                <div class="xp-footer">
+                    <span>0 XP</span>
+                    <span>300 XP · Professional</span>
+                </div>
             </div>
 
-            <!-- Statistics -->
-            <div class="skill-statistics">
-
+            <!-- Skill Statistics -->
+            <div class="statistics-area">
                 <h3>Skill Statistics</h3>
 
                 <div class="statistics-grid">
 
-                    <div>
+                    <div class="stat-card">
                         <span class="stat-icon">▦</span>
-                        <small>Total Skills</small>
+                        <span>Total Skills</span>
                         <strong>6</strong>
                     </div>
 
-                    <div>
-                        <span class="stat-icon completed-icon">✓</span>
-                        <small>Completed Skills</small>
+                    <div class="stat-card">
+                        <span class="stat-icon">✓</span>
+                        <span>Completed Skills</span>
                         <strong>2</strong>
                     </div>
 
-                    <div>
+                    <div class="stat-card">
                         <span class="stat-icon">◔</span>
-                        <small>Completion Rate</small>
+                        <span>Completion Rate</span>
                         <strong>33%</strong>
                     </div>
 
                 </div>
             </div>
 
-            <!-- Kanban Board -->
+            <!-- Skill Kanban Board -->
             <div class="kanban-heading">
                 <h3>Skill Kanban Board</h3>
-                <p>Skills are organised by their current progress status.</p>
+                <p>Skills organised according to their current status.</p>
             </div>
 
             <div class="kanban-board">
 
-                <!-- PLANNED -->
+                <!-- Planned -->
                 <div class="kanban-column planned">
-
                     <div class="column-heading">
-                        <span>▢</span>
+                        <span class="column-dot"></span>
                         <h4>Planned</h4>
-                        <small>2 skills</small>
+                        <span class="skill-count">2</span>
                     </div>
 
                     <article class="skill-card">
@@ -308,16 +345,14 @@
                         </div>
                         <span class="status planned-status">Planned</span>
                     </article>
-
                 </div>
 
-                <!-- IN PROGRESS -->
+                <!-- In Progress -->
                 <div class="kanban-column in-progress">
-
                     <div class="column-heading">
-                        <span>↻</span>
+                        <span class="column-dot"></span>
                         <h4>In Progress</h4>
-                        <small>2 skills</small>
+                        <span class="skill-count">2</span>
                     </div>
 
                     <article class="skill-card">
@@ -335,16 +370,14 @@
                         </div>
                         <span class="status progress-status">In Progress</span>
                     </article>
-
                 </div>
 
-                <!-- COMPLETED -->
+                <!-- Completed -->
                 <div class="kanban-column completed">
-
                     <div class="column-heading">
-                        <span>✓</span>
+                        <span class="column-dot"></span>
                         <h4>Completed</h4>
-                        <small>2 skills</small>
+                        <span class="skill-count">2</span>
                     </div>
 
                     <article class="skill-card">
@@ -362,26 +395,22 @@
                         </div>
                         <span class="status completed-status">Completed</span>
                     </article>
-
                 </div>
 
             </div>
 
             <p class="module-note">
-                Example progress values for Laboratory Work 10.
+                Example values for Laboratory Work 10.
                 JavaScript functionality will be added in Laboratory Work 12.
             </p>
+        </section>
 
-        </div>
-    </section>
-
-    <!-- LW10: SERVICES WITH ANIMATED GRADIENT -->
-    <section id="services" class="services section">
-        <div class="container">
-
-            <div class="section-title">
+        <!-- LW10 Complementary Task: Animated Services Gradient -->
+        <section id="services" class="section services-section">
+            <div class="section-heading">
+                <p class="eyebrow">WHAT I CAN DO</p>
                 <h2>Services</h2>
-                <p>Example services related to my web and technology interests</p>
+                <p>Areas related to my interests and developing skills.</p>
             </div>
 
             <div class="services-grid">
@@ -390,7 +419,7 @@
                     <span>01</span>
                     <h3>Website Development</h3>
                     <p>
-                        Creating simple and responsive personal websites
+                        Creating simple and responsive websites
                         using HTML and CSS.
                     </p>
                 </article>
@@ -400,126 +429,54 @@
                     <h3>Basic Data Analysis</h3>
                     <p>
                         Organising and analysing data with
-                        beginner-friendly programming tools.
+                        programming and analytical tools.
                     </p>
                 </article>
 
                 <article class="service-card">
                     <span>03</span>
-                    <h3>Website Styling</h3>
+                    <h3>Programming</h3>
                     <p>
-                        Improving page layouts, colours,
-                        typography and visual consistency.
+                        Developing programming fundamentals
+                        and solving basic technical problems.
                     </p>
                 </article>
 
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- LISTS AND TABLE -->
-    <section id="lists" class="lists section">
-        <div class="container">
-
-            <div class="section-title">
-                <h2>Lists &amp; Table (LW8)</h2>
-            </div>
-
-            <div class="row">
-
-                <div class="col">
-                    <ol class="lw8-ol">
-                        <li>
-                            Learn HTML
-                            <ul>
-                                <li>Tags</li>
-                                <li>Forms</li>
-                            </ul>
-                        </li>
-                        <li>Learn CSS</li>
-                        <li>Learn JavaScript</li>
-                    </ol>
-                </div>
-
-                <div class="col">
-                    <ul class="lw8-ul">
-                        <li>
-                            Responsive layout
-                            <ol>
-                                <li>Flexbox</li>
-                                <li>Grid</li>
-                            </ol>
-                        </li>
-                        <li>Accessible colours</li>
-                        <li>GitHub Pages</li>
-                    </ul>
-                </div>
-
-            </div>
-
-            <table class="lw8-table">
-                <thead>
-                    <tr>
-                        <th>Course</th>
-                        <th>Year</th>
-                        <th>Grade</th>
-                    </tr>
-                </thead>
-
-                <tbody>
-                    <tr>
-                        <td>Script Programming</td>
-                        <td>2026</td>
-                        <td>10</td>
-                    </tr>
-
-                    <tr>
-                        <td>Databases</td>
-                        <td>2025</td>
-                        <td>9</td>
-                    </tr>
-
-                    <tr>
-                        <td>Algorithms</td>
-                        <td>2025</td>
-                        <td>8</td>
-                    </tr>
-
-                    <tr>
-                        <td>Networks</td>
-                        <td>2024</td>
-                        <td>9</td>
-                    </tr>
-                </tbody>
-            </table>
-
-        </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="contact section">
-        <div class="container">
-
-            <div class="section-title">
+        <!-- Contact -->
+        <section id="contact" class="section contact-section">
+            <div class="section-heading">
+                <p class="eyebrow">GET IN TOUCH</p>
                 <h2>Contact</h2>
+                <p>Thank you for visiting my personal CV website.</p>
             </div>
 
-            <form onsubmit="return false">
-                <input type="email" placeholder="Your email">
-                <input type="text" placeholder="Subject">
-                <button type="submit">Send message</button>
-            </form>
+            <div class="contact-card">
+                <div>
+                    <span class="contact-label">NAME</span>
+                    <strong>Sabir Hasanov</strong>
+                </div>
 
-        </div>
-    </section>
+                <div>
+                    <span class="contact-label">LOCATION</span>
+                    <strong>Vilnius, Lithuania</strong>
+                </div>
 
-    <footer class="footer">
-        <div class="credits">
-            Designed by <a href="#home">Sabir Hasanov</a>
-        </div>
+                <a href="mailto:your-email@example.com" class="primary-button">
+                    Send an Email
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Sabir Hasanov. Personal CV Website.</p>
+        <a href="#home">Back to top ↑</a>
     </footer>
-
-</main>
 
 </body>
 </html>
+
