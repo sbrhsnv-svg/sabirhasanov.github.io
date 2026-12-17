@@ -1,319 +1,201 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Sabir Hasanov">
-    <meta name="description" content="Personal CV and portfolio of Sabir Hasanov">
-    <title>Sabir Hasanov | Personal Portfolio</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SAQR Hospitality | Health Tourism &amp; Major Events Hospitality, Baku</title>
+<style>
+:root{--bg:#fff;--alt:#f6f3ec;--tx:#2b3235;--mu:#5d6669;--gold:#a8833a;--gold2:#c9a65a;--bd:#e4ddcc;--card:#fff;--ink:#12171a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14181a;--alt:#1b2023;--tx:#ecebe6;--mu:#a3abae;--gold:#d2ae62;--gold2:#e0c07c;--bd:#2d3437;--card:#20262a}}
+:root[data-theme="dark"]{--bg:#14181a;--alt:#1b2023;--tx:#ecebe6;--mu:#a3abae;--gold:#d2ae62;--gold2:#e0c07c;--bd:#2d3437;--card:#20262a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 "Helvetica Neue",Arial,sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.2;margin:0 0 .6em}
+h1{font-size:clamp(2rem,5vw,3.4rem)}h2{font-size:clamp(1.6rem,3.5vw,2.3rem)}
+a{color:var(--gold)}.w{max-width:1080px;margin:auto;padding:0 20px}
+.btn{display:inline-block;background:var(--gold);color:#fff;border:0;padding:12px 28px;border-radius:2px;font:inherit;letter-spacing:.08em;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--gold2)}.btn.o{background:none;border:1px solid var(--gold2);color:var(--gold2)}
 
-  
-   <link rel="stylesheet" href="assets/img/CSS/main.css">
-   <link rel="stylesheet" href="assets/img/CSS/custom.css">
+/* Entrance */
+#splash{position:fixed;inset:0;z-index:100;display:grid;place-items:center;text-align:center;color:#f3ecd9;background:radial-gradient(circle at 50% 40%,#26302f,#0d1112 70%);transition:opacity .9s,visibility .9s}
+#splash.out{opacity:0;visibility:hidden}
+#splash svg{position:absolute;width:min(130vmin,900px);opacity:.55}
+#splash circle,#splash rect{fill:none;stroke:#c9a65a;stroke-width:1;stroke-dasharray:1000;stroke-dashoffset:1000;animation:draw 3.2s ease forwards}
+#splash rect{animation-delay:.6s}#splash circle:nth-child(2){animation-delay:.3s}#splash circle:nth-child(3){animation-delay:.6s}#splash circle:nth-child(4){animation-delay:.9s}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.sc{position:relative;padding:20px;animation:rise 1.4s .4s both}
+.sc .lg{width:190px;height:190px;margin:0 auto 26px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 0 0 8px #c9a65a33,0 0 60px #c9a65a44}
+.sc .lg img{width:150px}
+.sc .e{letter-spacing:.4em;font-size:.75rem;text-transform:uppercase;color:#c9a65a}
+.sc h1{margin:12px 0 28px;font-style:italic}
+
+/* Header and tabs */
+.top{background:var(--ink);color:#d8cfb8;font-size:.8rem;padding:6px 0}
+.top .w{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.top a{color:#e0c07c;text-decoration:none}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--bd)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--ink);z-index:30}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.nav img{height:50px;background:#fff;border-radius:6px}
+.tabs{display:flex;gap:4px;flex-wrap:wrap}
+.tabs a{color:var(--tx);text-decoration:none;padding:9px 16px;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:2px solid transparent}
+.tabs a:hover{color:var(--gold)}.tabs a.on{color:var(--gold);border-color:var(--gold)}
+
+.pg{display:none;animation:rise .6s both}.pg.on{display:block}
+.hero{padding:110px 0;text-align:center;color:#f3ecd9;background:radial-gradient(circle at 50% 0,#2b3735,#0d1112 75%);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:repeating-radial-gradient(circle at 50% 120%,transparent 0 38px,#c9a65a18 39px 40px)}
+.hero .w{position:relative;z-index:1}.hero p{max-width:640px;margin:0 auto 30px;color:#c9c4b4;font-size:1.1rem}
+.eyebrow{color:#c9a65a;letter-spacing:.3em;font-size:.75rem;text-transform:uppercase;margin-bottom:14px}
+.pad{padding:64px 0}.alt{background:var(--alt)}
+.sub{color:var(--mu);max-width:620px;margin-bottom:34px}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.card{background:var(--card);border:1px solid var(--bd);border-top:3px solid var(--gold);padding:28px}
+.card ul{margin:0;padding-left:18px;color:var(--mu)}
+.ceo{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.av{width:84px;height:84px;border-radius:50%;background:var(--gold);color:#fff;display:grid;place-items:center;font:2rem Georgia,serif}
+form{display:grid;gap:14px;grid-template-columns:1fr 1fr}form .f{grid-column:1/-1}
+label{display:block;font-size:.8rem;letter-spacing:.05em;color:var(--mu);margin-bottom:4px}
+input,select,textarea{width:100%;padding:11px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit;border-radius:2px}
+@media(max-width:560px){form{grid-template-columns:1fr}}
+.ok{display:none;padding:14px;border:1px solid var(--gold);margin-top:14px}
+
+/* Contacts: shown under every tab */
+.contact{background:var(--ink);color:#d8cfb8;padding:44px 0}
+.contact .g{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.contact h3{color:#e0c07c;font-size:1.1rem}.contact a{color:#e0c07c}
+footer{background:#0b0e0f;color:#8a9092;text-align:center;font-size:.8rem;padding:16px}
+
+#cb{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40}
+#cb>button{width:58px;height:58px;border-radius:50%;border:0;background:var(--gold);color:#fff;font-size:1.5rem;cursor:pointer;box-shadow:0 4px 16px #0004}
+#cp{display:none;position:absolute;right:0;bottom:70px;width:min(340px,calc(100vw - 36px));height:460px;max-height:70vh;background:var(--card);border:1px solid var(--bd);box-shadow:0 8px 30px #0004;flex-direction:column}
+#cp.on{display:flex}#ch{background:var(--gold);color:#fff;padding:12px 16px;font-family:Georgia,serif}
+#cm{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px}
+.m{max-width:85%;padding:8px 12px;font-size:.9rem;border-radius:10px;background:var(--alt)}.m.u{align-self:flex-end;background:var(--gold);color:#fff}
+.q{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 8px}
+.q button{border:1px solid var(--gold);background:none;color:var(--gold);padding:4px 10px;border-radius:14px;font-size:.78rem;cursor:pointer}
+#cf{display:flex;border-top:1px solid var(--bd)}#cf input{border:0;flex:1}#cf button{border:0;background:none;color:var(--gold);padding:0 14px;font-size:1.1rem;cursor:pointer}
+</style>
 </head>
 <body>
-    <header class="header">
-        <nav class="navbar container">
-            <a href="#home" class="logo">SH<span>.</span></a>
-            <div class="nav-links">
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#resume">Resume</a>
-                <a href="#skills">Skills</a>
-                <a href="#services">Interests</a>
-                <a href="#contact">Contact</a>
-            </div>
-            <a href="#contact" class="nav-button">Let's Talk</a>
-        </nav>
-    </header>
 
-    <main>
-        <section class="hero" id="home">
-            <div class="container hero-content">
-                <div class="hero-text">
-                    <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
-                    <h1>Hi, I'm <span>Sabir Hasanov</span></h1>
-                    <h2>Student &amp; Future AI Specialist</h2>
-                    <p class="hero-description">
-                        I am a university student interested in technology,
-                        programming, artificial intelligence and continuous
-                        personal development.
-                    </p>
-                    <div class="hero-buttons">
-                        <a href="#resume" class="button primary-button">View My CV</a>
-                        <a href="#contact" class="button secondary-button">Contact Me</a>
-                    </div>
-                    <p class="hero-location">📍 Vilnius, Lithuania</p>
-                </div>
+<div id="splash">
+<svg viewBox="0 0 400 400"><circle cx="200" cy="200" r="190"/><circle cx="200" cy="200" r="165"/><circle cx="200" cy="200" r="140"/><circle cx="200" cy="200" r="115"/><rect x="80" y="80" width="240" height="240" transform="rotate(45 200 200)"/></svg>
+<div class="sc">
+<div class="lg"><img src="logo.png" alt="SAQR Hospitality"></div>
+<div class="e">Baku · Azerbaijan</div>
+<h1>Where every journey is a welcome</h1>
+<button class="btn" id="enter">Enter</button>
+</div></div>
 
-                <div class="hero-card">
-                    <div class="profile-circle">SH</div>
-                    <p class="profile-name">Sabir Hasanov</p>
-                    <p class="profile-role">AI Systems Student</p>
-                    <div class="profile-divider"></div>
-                    <div class="profile-info">
-                        <p><span>Education</span><strong>Vilnius Tech</strong></p>
-                        <p><span>Location</span><strong>Vilnius</strong></p>
-                        <p><span>Focus</span><strong>Technology &amp; AI</strong></p>
-                    </div>
-                </div>
-            </div>
-        </section>
+<div class="top"><div class="w"><span>Baku, Azerbaijan</span><a href="mailto:info@saqrhospitality.com">info@saqrhospitality.com</a></div></div>
+<header><div class="w nav">
+<a href="#home"><img src="logo.png" alt="SAQR Hospitality logo"></a>
+<nav class="tabs"><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About Us</a><a href="#achievements">Achievements</a><a href="#request">Request</a></nav>
+</div></header>
 
-        <section class="section about-section" id="about">
-            <div class="container">
-                <div class="section-heading">
-                    <p class="eyebrow">GET TO KNOW ME</p>
-                    <h2>About <span>Me</span></h2>
-                </div>
-                <div class="about-content">
-                    <div class="about-decoration" aria-hidden="true">
-                        <div class="about-shape shape-one"></div>
-                        <div class="about-shape shape-two"></div>
-                        <div class="about-initials">SH</div>
-                    </div>
-                    <div class="about-text">
-                        <h3>A little bit about myself</h3>
-                        <p>
-                            My name is Sabir Hasanov. I am a student at Vilnius Tech,
-                            currently studying AI Systems. I am interested in
-                            programming, artificial intelligence and modern technologies.
-                        </p>
-                        <p>
-                            I enjoy learning new skills, solving problems and improving
-                            my technical knowledge. My goal is to gain practical
-                            experience and develop into a professional in technology.
-                        </p>
-                        <div class="about-details">
-                            <div><span>Name</span><strong>Sabir Hasanov</strong></div>
-                            <div><span>Birthday</span><strong>9 August 2007</strong></div>
-                            <div><span>City</span><strong>Vilnius, Lithuania</strong></div>
-                            <div><span>Degree</span><strong>Bachelor</strong></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+<main>
+<section class="pg" id="p-home">
+<div class="hero"><div class="w">
+<div class="eyebrow">Health Tourism · F1 · Olympic Games</div>
+<h1>Hospitality, elevated for the world’s biggest moments</h1>
+<p>SAQR Hospitality delivers health tourism programmes and premium hospitality for Formula 1 and Olympic Games guests, from the heart of Baku.</p>
+<a class="btn" href="#request">Make a request</a> <a class="btn o" href="#services">Our services</a>
+</div></div>
+<div class="pad"><div class="w grid">
+<div class="card"><h3>Health Tourism</h3><p>Care and travel, coordinated end to end.</p><a href="#services">Learn more →</a></div>
+<div class="card"><h3>F1 &amp; Olympic Hospitality</h3><p>Premium guest programmes for major sporting events.</p><a href="#services">Learn more →</a></div>
+</div></div>
+</section>
 
-        <section class="section resume-section" id="resume">
-            <div class="container">
-                <div class="section-heading">
-                    <p class="eyebrow">MY BACKGROUND</p>
-                    <h2>Education &amp; <span>Experience</span></h2>
-                </div>
-                <div class="resume-grid">
-                    <article class="resume-card">
-                        <div class="resume-icon">🎓</div>
-                        <p class="resume-date">2025 – Present</p>
-                        <h3>Bachelor's Degree</h3>
-                        <h4>Vilnius Tech</h4>
-                        <p>
-                            Studying AI Systems and developing knowledge in programming,
-                            mathematics and information technologies.
-                        </p>
-                    </article>
-                    <article class="resume-card">
-                        <div class="resume-icon">💼</div>
-                        <p class="resume-date">Work Experience</p>
-                        <h3>Event Supervisor</h3>
-                        <h4>Sagar Hospitality</h4>
-                        <p>
-                            Experience in event supervision, organisation,
-                            communication and working with people.
-                        </p>
-                    </article>
-                </div>
-            </div>
-        </section>
+<section class="pg" id="p-services"><div class="pad"><div class="w">
+<h2>Our Services</h2><p class="sub">Two specialist areas, one standard: attentive, discreet and seamless service.</p>
+<div class="grid">
+<div class="card"><h3>Health Tourism</h3><p>Travel and care, coordinated end to end for guests visiting Azerbaijan for medical and wellness purposes.</p>
+<ul><li>Clinic and specialist coordination</li><li>Accommodation and airport transfers</li><li>Personal assistance and translation</li><li>Recovery and wellness stays</li></ul></div>
+<div class="card"><h3>Hospitality for F1 &amp; Olympic Games</h3><p>Premium guest programmes for major international sporting events, tailored for individuals, groups and corporate clients.</p>
+<ul><li>Accommodation and event packages</li><li>Ground transport and concierge</li><li>VIP and corporate guest handling</li><li>On-site support during the event</li></ul></div>
+</div></div></div></section>
 
-        <section class="section skills-section" id="skills">
-            <div class="container">
-                <div class="section-heading">
-                    <p class="eyebrow">LAB WORK 10</p>
-                    <h2>My Skill <span>Progress</span></h2>
-                    <p class="section-description">
-                        A visual overview of my current competencies, learning progress
-                        and future goals.
-                    </p>
-                </div>
+<section class="pg" id="p-about"><div class="pad"><div class="w">
+<h2>About Us</h2><p class="sub">Based in Baku, a city that hosts world-class international events, SAQR Hospitality connects visitors with the comfort, care and local knowledge they need.</p>
+<div class="card ceo"><div class="av">R</div><div><h3 style="margin:0">Rufat Hasanov</h3><div style="color:var(--gold)">Chief Executive Officer</div><p style="margin:.4em 0 0;color:var(--mu)">Leading SAQR Hospitality’s vision of world-class service for visitors to Azerbaijan.</p></div></div>
+</div></div></section>
 
-                <div class="xp-dashboard">
-                    <div class="xp-main">
-                        <p class="dashboard-label">TOTAL EXPERIENCE</p>
-                        <h3><span id="total-xp">140</span> <span>XP</span></h3>
-                        <p class="rank-label" id="level-rank">Level 2 — Trainee</p>
-                        <div class="xp-progress" role="progressbar"
-                             aria-label="XP progress" aria-valuemin="0"
-                             aria-valuemax="100" aria-valuenow="90">
-                            <div class="xp-progress-fill" id="xp-progress-fill" style="width:90%"></div>
-                        </div>
-                        <p class="xp-note" id="xp-note">90 / 100 XP progress to the next level.</p>
-                    </div>
-                    <div class="xp-stat">
-                        <span class="stat-icon">📚</span>
-                        <h3 id="total-skills">8</h3>
-                        <p>Total Skills</p>
-                    </div>
-                    <div class="xp-stat">
-                        <span class="stat-icon">✓</span>
-                        <h3 id="completed-skills">3</h3>
-                        <p>Completed Skills</p>
-                    </div>
-                    <div class="xp-stat">
-                        <span class="stat-icon">%</span>
-                        <h3 id="completion-rate">37.5%</h3>
-                        <p>Completion Rate</p>
-                    </div>
-                </div>
+<section class="pg" id="p-achievements"><div class="pad"><div class="w">
+<h2>Achievements</h2><p class="sub">Milestones and highlights of SAQR Hospitality.</p>
+<div class="grid" id="ach"></div>
+</div></div></section>
 
-                <div class="level-table-wrapper">
-                    <h3>XP Level System</h3>
-                    <table class="level-table">
-                        <thead>
-                            <tr><th>Level</th><th>XP Required</th><th>Rank</th></tr>
-                        </thead>
-                        <tbody>
-                            <tr data-level="1"><td>Level 1</td><td>0–49 XP</td><td>Beginner</td></tr>
-                            <tr data-level="2"><td>Level 2</td><td>50–149 XP</td><td>Trainee</td></tr>
-                            <tr data-level="3"><td>Level 3</td><td>150–299 XP</td><td>Specialist</td></tr>
-                            <tr data-level="4">
-                                <td>Level 4</td><td>300+ XP</td><td>Professional</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
+<section class="pg" id="p-request"><div class="pad alt"><div class="w">
+<h2>Send Us a Request</h2><p class="sub">Tell us what you need and we will come back to you promptly.</p>
+<form id="rf">
+<div><label>Full name</label><input name="n" required></div>
+<div><label>Email</label><input type="email" name="e" required></div>
+<div><label>Phone / WhatsApp</label><input name="p"></div>
+<div><label>Service</label><select name="s"><option>Health Tourism</option><option>Formula 1 Hospitality</option><option>Olympic Games Hospitality</option><option>Other</option></select></div>
+<div><label>Arrival date</label><input type="date" name="a"></div>
+<div><label>Number of guests</label><input type="number" min="1" name="g"></div>
+<div class="f"><label>Your request</label><textarea rows="5" name="m" required></textarea></div>
+<div class="f"><button class="btn" type="submit">Send request</button></div>
+</form>
+<div class="ok" id="ok">Thank you! Your email app should open with your request ready to send to Ruf212@gmail.com.</div>
+</div></div></section>
+</main>
 
-                <div class="kanban-board" id="kanban-board">
-                    <section class="kanban-column" data-status="Completed">
-                        <div class="column-heading completed-heading">
-                            <h3>Completed</h3><span id="completed-count">0 Skills</span>
-                        </div>
-                        <div class="skill-list" id="completed-list"></div>
-                    </section>
-                    <section class="kanban-column" data-status="In Progress">
-                        <div class="column-heading progress-heading">
-                            <h3>In Progress</h3><span id="progress-count">0 Skills</span>
-                        </div>
-                        <div class="skill-list" id="progress-list"></div>
-                    </section>
-                    <section class="kanban-column" data-status="Planned">
-                        <div class="column-heading planned-heading">
-                            <h3>Planned</h3><span id="planned-count">0 Skills</span>
-                        </div>
-                        <div class="skill-list" id="planned-list"></div>
-                    </section>
-                </div>
-                <p class="data-note">Change a skill status to update XP, level, rank and statistics. Your choices are saved in this browser.</p>
-            </div>
-        </section>
+<!-- Contacts: visible on every tab -->
+<div class="contact"><div class="w g">
+<div><h3>Contact</h3><p>CEO: Rufat Hasanov<br><a href="mailto:Ruf212@gmail.com">Ruf212@gmail.com</a></p></div>
+<div><h3>Location</h3><p>Baku, Azerbaijan</p></div>
+<div><h3>Need something?</h3><p><a href="#request">Send a request</a> or ask our assistant in the chat.</p></div>
+</div></div>
+<footer>© <span id="y"></span> SAQR Hospitality · Baku, Azerbaijan</footer>
 
-        <section class="section services-section" id="services">
-            <div class="container">
-                <div class="section-heading">
-                    <p class="eyebrow">WHAT I AM INTERESTED IN</p>
-                    <h2>My Areas of <span>Interest</span></h2>
-                </div>
-                <div class="services-grid">
-                    <article class="service-card">
-                        <div class="service-icon">💻</div>
-                        <h3>Programming</h3>
-                        <p>Learning programming languages and developing practical software skills.</p>
-                    </article>
-                    <article class="service-card">
-                        <div class="service-icon">🤖</div>
-                        <h3>Artificial Intelligence</h3>
-                        <p>Exploring AI technologies, machine learning and intelligent systems.</p>
-                    </article>
-                    <article class="service-card">
-                        <div class="service-icon">🌐</div>
-                        <h3>Web Development</h3>
-                        <p>Building websites and learning modern web technologies.</p>
-                    </article>
-                </div>
-            </div>
-        </section>
+<div id="cb"><div id="cp"><div id="ch">SAQR Assistant</div><div id="cm"></div>
+<div class="q"><button>Services</button><button>Health tourism</button><button>F1 &amp; Olympics</button><button>Contact</button></div>
+<form id="cf"><input id="ci" placeholder="Type your question…" autocomplete="off"><button>➤</button></form></div>
+<button id="ct" aria-label="Open chat">💬</button></div>
 
-        <section class="section contact-section" id="contact">
-            <div class="container">
-                <div class="section-heading">
-                    <p class="eyebrow">GET IN TOUCH</p>
-                    <h2>Contact <span>Me</span></h2>
-                    <p class="section-description">
-                        Feel free to contact me for professional opportunities or collaboration.
-                    </p>
-                </div>
-                <div class="contact-card">
-                    <form id="contact-form" novalidate>
-                        <div class="form-grid">
-                            <div class="form-field">
-                                <label for="first-name">First name *</label>
-                                <input id="first-name" name="firstName" type="text" autocomplete="given-name" required>
-                                <small class="field-error" id="first-name-error"></small>
-                            </div>
-                            <div class="form-field">
-                                <label for="last-name">Last name *</label>
-                                <input id="last-name" name="lastName" type="text" autocomplete="family-name" required>
-                                <small class="field-error" id="last-name-error"></small>
-                            </div>
-                            <div class="form-field">
-                                <label for="email">Email address *</label>
-                                <input id="email" name="email" type="email" autocomplete="email" required>
-                                <small class="field-error" id="email-error"></small>
-                            </div>
-                            <div class="form-field">
-                                <label for="phone">Phone number *</label>
-                                <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="+370 6xx xxxxx" maxlength="14" required>
-                                <small class="field-error" id="phone-error"></small>
-                            </div>
-                            <div class="form-field full-width">
-                                <label for="address">Address *</label>
-                                <input id="address" name="address" type="text" autocomplete="street-address" required>
-                                <small class="field-error" id="address-error"></small>
-                            </div>
-                        </div>
-                        <fieldset class="rating-fields">
-                            <legend>Rate this CV website (1–10) *</legend>
-                            <div class="form-grid">
-                                <div class="form-field">
-                                    <label for="rating-design">Visual design</label>
-                                    <input id="rating-design" name="designRating" type="number" min="1" max="10" step="1" placeholder="1–10" required>
-                                    <small class="field-error" id="rating-design-error"></small>
-                                </div>
-                                <div class="form-field">
-                                    <label for="rating-content">Content quality</label>
-                                    <input id="rating-content" name="contentRating" type="number" min="1" max="10" step="1" placeholder="1–10" required>
-                                    <small class="field-error" id="rating-content-error"></small>
-                                </div>
-                                <div class="form-field">
-                                    <label for="rating-usability">Ease of use</label>
-                                    <input id="rating-usability" name="usabilityRating" type="number" min="1" max="10" step="1" placeholder="1–10" required>
-                                    <small class="field-error" id="rating-usability-error"></small>
-                                </div>
-                            </div>
-                        </fieldset>
-                        <div class="form-actions">
-                            <button class="button primary-button" id="submit-button" type="submit" disabled>Submit</button>
-                            <button class="button secondary-button" id="clear-button" type="reset">Clear</button>
-                        </div>
-                        <p class="form-required-note">* Required fields. All fields must be valid before submitting.</p>
-                    </form>
-                    <div id="form-result" class="form-result" aria-live="polite" hidden>
-                        <h3>Submitted information</h3>
-                        <pre id="submitted-data"></pre>
-                        <p id="average-rating" class="average-rating"></p>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
+<script>
+// Add milestones here, e.g. {t:"Title",d:"Description"}
+var ACH=[];
+document.getElementById("ach").innerHTML=ACH.length?ACH.map(function(x){return '<div class="card"><h3>'+x.t+'</h3><p>'+x.d+'</p></div>'}).join(""):'<div class="card"><h3>Milestones coming soon</h3><p>We are preparing a full overview of SAQR Hospitality’s achievements. Please contact us for references and details.</p></div>';
+document.getElementById("y").textContent=new Date().getFullYear();
 
-    <footer class="footer">
-        <div class="container">
-            <a href="#home" class="logo">SH<span>.</span></a>
-            <p>© 2026 Sabir Hasanov. All Rights Reserved.</p>
-            <a href="#home" class="back-to-top">Back to top ↑</a>
-        </div>
-    </footer>
-    <script src="assets/js/custom.js" defer></script>
+// Entrance
+document.getElementById("enter").onclick=function(){document.getElementById("splash").classList.add("out")};
+
+// Tabs
+var names=["home","services","about","achievements","request"];
+function show(h){if(names.indexOf(h)<0)h="home";
+names.forEach(function(n){document.getElementById("p-"+n).classList.toggle("on",n===h)});
+document.querySelectorAll(".tabs a").forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+h)});
+window.scrollTo(0,0);try{history.replaceState(null,"","#"+h)}catch(e){}}
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;e.preventDefault();show(a.getAttribute("href").slice(1))});
+show(location.hash.slice(1));
+
+// Request form
+document.getElementById("rf").onsubmit=function(e){e.preventDefault();var f=e.target,v=function(k){return f[k].value||"-"};
+var b="Name: "+v("n")+"\nEmail: "+v("e")+"\nPhone: "+v("p")+"\nService: "+v("s")+"\nArrival: "+v("a")+"\nGuests: "+v("g")+"\n\n"+v("m");
+location.href="mailto:Ruf212@gmail.com?subject="+encodeURIComponent("Request: "+v("s"))+"&body="+encodeURIComponent(b);
+document.getElementById("ok").style.display="block"};
+
+// Chat
+var cp=document.getElementById("cp"),cm=document.getElementById("cm"),ci=document.getElementById("ci");
+function say(t,u){var d=document.createElement("div");d.className="m"+(u?" u":"");d.textContent=t;cm.appendChild(d);cm.scrollTop=cm.scrollHeight}
+function reply(t){t=t.toLowerCase();var r;
+if(/health|medical|clinic|doctor|wellness|treat/.test(t))r="Our Health Tourism service coordinates clinics, accommodation, transfers and personal assistance for guests visiting Azerbaijan.";
+else if(/f1|formula|olymp|event|game|race|vip/.test(t))r="We provide premium hospitality for Formula 1 and Olympic Games guests: accommodation, transport, concierge and on-site support.";
+else if(/contact|email|mail|phone|call|reach/.test(t))r="You can reach us at Ruf212@gmail.com or use the Request tab.";
+else if(/ceo|who|rufat|team|about/.test(t))r="SAQR Hospitality is based in Baku, Azerbaijan, and led by CEO Rufat Hasanov.";
+else if(/where|baku|locat|address/.test(t))r="We are based in Baku, Azerbaijan.";
+else if(/service|offer|do you/.test(t))r="We offer two services: Health Tourism, and Hospitality for Formula 1 and Olympic Games.";
+else if(/price|cost|quote|book|rate/.test(t))r="Pricing depends on dates, group size and services. Please send a request and we will prepare a quote.";
+else if(/hi|hello|hey|salam/.test(t))r="Hello! How can I help you today?";
+else r="I’m not sure about that. Please use the Request tab or email Ruf212@gmail.com and our team will assist you personally.";
+setTimeout(function(){say(r)},350)}
+document.getElementById("ct").onclick=function(){cp.classList.toggle("on");if(!cm.children.length)say("Welcome to SAQR Hospitality! Ask me about our services or how to make a request.")};
+document.getElementById("cf").onsubmit=function(e){e.preventDefault();var t=ci.value.trim();if(!t)return;say(t,1);ci.value="";reply(t)};
+document.querySelectorAll(".q button").forEach(function(b){b.onclick=function(){say(b.textContent,1);reply(b.textContent)}});
+</script>
 </body>
 </html>
